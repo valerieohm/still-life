@@ -1,0 +1,102 @@
+{
+  "schema_version": "0.1-draft",
+  "camera": {
+    "position": [0.0, 2.0, 7.0],
+    "target": [0.0, 0.8, 0.0],
+    "up": [0.0, 1.0, 0.0],
+    "fov_degrees": 40.0
+  },
+  "render_settings": {
+    "width": 1280,
+    "height": 720,
+    "samples_per_pixel": 32,
+    "max_bounces": 4,
+    "seed": 42
+  },
+  "lights": [
+    {
+      "type": "point",
+      "position": [4.0, 6.0, 2.0],
+      "intensity": 50.0,
+      "color": [1.0, 0.98, 0.95]
+    }
+  ],
+  "objects": [
+    {
+      "id": "block_1",
+      "type": "block",
+      "transform": {
+        "position": [-2.0, 0.5, 0.0],
+        "rotation": [0.0, 15.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "geometry": {
+        "dimensions": [1.0, 1.0, 1.0]
+      },
+      "material": {
+        "base_color": [0.2, 0.6, 0.9],
+        "emission_color": [0.0, 0.0, 0.0],
+        "emission_strength": 0.0,
+        "texture_map": "textures/block_checker.png"
+      }
+    },
+    {
+      "id": "cylinder_1",
+      "type": "cylinder",
+      "transform": {
+        "position": [-0.5, 0.75, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "geometry": {
+        "radius": 0.4,
+        "height": 1.5,
+        "axis": [0.0, 1.0, 0.0]
+      },
+      "material": {
+        "base_color": [0.75, 0.75, 0.78],
+        "emission_color": [0.0, 0.0, 0.0],
+        "emission_strength": 0.0,
+        "texture_map": ""
+      }
+    },
+    {
+      "id": "sphere_1",
+      "type": "sphere",
+      "transform": {
+        "position": [1.0, 0.6, 0.2],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "geometry": {
+        "radius": 0.6
+      },
+      "material": {
+        "base_color": [0.9, 0.4, 0.2],
+        "emission_color": [0.0, 0.0, 0.0],
+        "emission_strength": 0.0,
+        "texture_map": ""
+      }
+    },
+    {
+      "id": "prism_1",
+      "type": "prism",
+      "transform": {
+        "position": [2.6, 0.7, -0.2],
+        "rotation": [0.0, -20.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "geometry": {
+        "sides": 6,
+        "radius": 0.45,
+        "height": 1.4
+      },
+      "material": {
+        "base_color": [0.4, 0.9, 0.5],
+        "emission_color": [0.0, 0.0, 0.0],
+        "emission_strength": 0.0,
+        "texture_map": ""
+      }
+    }
+  ]
+}

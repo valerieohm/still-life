@@ -1,0 +1,14 @@
+# Bazel outputs
+bazel-*
+
+# Build artifacts
+build/
+out/
+output/
+*.o
+*.a
+*.so
+
+# Editor/OS
+.vscode/*.code-workspace
+.DS_Store

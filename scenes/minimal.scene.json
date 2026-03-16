@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1-draft",
+  "camera": {
+    "position": [0.0, 1.0, 4.0],
+    "target": [0.0, 0.5, 0.0],
+    "up": [0.0, 1.0, 0.0],
+    "fov_degrees": 45.0
+  },
+  "render_settings": {
+    "width": 640,
+    "height": 360,
+    "samples_per_pixel": 16,
+    "max_bounces": 4,
+    "seed": 42
+  },
+  "lights": [
+    {
+      "type": "point",
+      "position": [2.0, 4.0, 2.0],
+      "intensity": 35.0,
+      "color": [1.0, 1.0, 1.0]
+    }
+  ],
+  "objects": [
+    {
+      "id": "sphere_1",
+      "type": "sphere",
+      "transform": {
+        "position": [0.0, 0.5, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+      },
+      "geometry": {
+        "radius": 0.5
+      },
+      "material": {
+        "base_color": [0.8, 0.2, 0.2],
+        "emission_color": [0.0, 0.0, 0.0],
+        "emission_strength": 0.0,
+        "texture_map": ""
+      }
+    }
+  ]
+}

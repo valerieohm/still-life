@@ -1,0 +1,27 @@
+load("@rules_cc//cc:defs.bzl", "cc_test")
+load("@rules_cc//cc:defs.bzl", "cc_library")
+
+package(default_visibility = ["//visibility:public"])
+
+cc_library(
+    name = "test_framework",
+    hdrs = ["test_framework.h"],
+)
+
+cc_test(
+    name = "unit_smoke_test",
+    srcs = ["unit_smoke_test.cc"],
+    deps = [
+        "//src/core:core",
+        "//src/materials:materials",
+        "//src/render:render",
+        "//src/scene:scene",
+        "//tests:test_framework",
+    ],
+)
+
+cc_test(
+    name = "golden_harness_test",
+    srcs = ["golden_harness_test.cc"],
+    deps = ["//tests:test_framework"],
+)

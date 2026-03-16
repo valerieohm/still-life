@@ -1,0 +1,14 @@
+package(default_visibility = ["//visibility:public"])
+
+exports_files([
+    "all_primitives_placeholder.scene.json",
+    "minimal.scene.json",
+])
+
+filegroup(
+    name = "all_scenes",
+    srcs = [
+        "all_primitives_placeholder.scene.json",
+        "minimal.scene.json",
+    ],
+)

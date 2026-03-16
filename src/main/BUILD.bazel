@@ -1,0 +1,14 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary")
+
+package(default_visibility = ["//visibility:public"])
+
+cc_binary(
+    name = "still_life",
+    srcs = ["main.cc"],
+    deps = [
+        "//src/core:core",
+        "//src/materials:materials",
+        "//src/render:render",
+        "//src/scene:scene",
+    ],
+)
